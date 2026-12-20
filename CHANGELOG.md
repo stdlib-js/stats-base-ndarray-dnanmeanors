@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-09)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
 -   [`82ee27d`](https://github.com/stdlib-js/stdlib/commit/82ee27d7a9610ee0f83b9893f613de4b3e11b6e6) - **bench:** generate arrays with `NaN` values [(#14402)](https://github.com/stdlib-js/stdlib/pull/14402) _(by Ujjwal Verma)_
 -   [`d4855f5`](https://github.com/stdlib-js/stdlib/commit/d4855f53879f5eff85801596b21a52fe3f8281ad) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`44b9204`](https://github.com/stdlib-js/stdlib/commit/44b92048a179718d7e0c04375a0408464606b2db) - **feat:** add C implementation for `stats/base/ndarray/dnanmeanors` [(#14053)](https://github.com/stdlib-js/stdlib/pull/14053) _(by Ujjwal Verma, Athan Reines)_
